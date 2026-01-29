@@ -1,0 +1,6 @@
+@ParameterMatcher_HostAddress = http://localhost:5277
+
+GET {{ParameterMatcher_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
